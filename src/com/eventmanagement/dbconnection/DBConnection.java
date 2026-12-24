@@ -11,7 +11,7 @@ public class DBConnection {
     private static final String USERNAME = System.getenv("DB_USERNAME");
     private static final String PASSWORD = System.getenv("DB_PASSWORD");
 
-    public static Connection getConnection() throws SQLException {
+    public static Connection getConnect() throws SQLException {
 
         if (URL == null || USERNAME == null || PASSWORD == null) {
             throw new IllegalStateException(
